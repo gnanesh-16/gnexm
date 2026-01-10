@@ -1,50 +1,155 @@
+# Proprietary Software License
+
 Copyright (c) 2026 Gnanesh Balusa. All Rights Reserved.
 
-PROPRIETARY SOFTWARE LICENSE
+## PROPRIETARY SOFTWARE LICENSE
 
-This software and associated documentation files (the "Software") are the 
+This software and associated documentation files (the "Software") are the
 exclusive property of Gnanesh Balusa ("Owner").
 
-TERMS AND CONDITIONS:
+---
 
-1. COPYRIGHT NOTICE
-   This Software is protected by copyright laws and international copyright 
-   treaties, as well as other intellectual property laws and treaties.
+## TERMS AND CONDITIONS
 
-2. OWNERSHIP
-   All rights, title, and interest in and to the Software, including all 
-   intellectual property rights, are and shall remain the exclusive property 
-   of the Owner.
+### 1. COPYRIGHT NOTICE
 
-3. RESTRICTIONS
-   You may NOT, without express written permission from the Owner:
-   - Copy, reproduce, or duplicate the Software
-   - Modify, adapt, or create derivative works
-   - Distribute, sell, lease, or transfer the Software
-   - Reverse engineer, decompile, or disassemble the Software
-   - Remove or alter any copyright notices
+This Software is protected by copyright laws and international copyright
+treaties, as well as other intellectual property laws and treaties.
 
-4. PERSONAL REFERENCE USE ONLY
-   This Software is made publicly available solely for the Owner's personal 
-   reference and portfolio demonstration purposes.
+### 2. OWNERSHIP
 
-5. ENFORCEMENT
-   Any unauthorized use, copying, or distribution of this Software constitutes 
-   copyright infringement and will result in:
-   - Immediate legal action under applicable copyright laws
-   - Claims for monetary damages and injunctive relief
-   - Recovery of attorney fees and court costs
-   - Criminal prosecution where applicable
+All rights, title, and interest in and to the Software, including all
+intellectual property rights, are and shall remain the exclusive property
+of the Owner.
 
-6. LEGAL JURISDICTION
-   This license shall be governed by and construed in accordance with the laws 
-   applicable to the Owner's jurisdiction, without regard to its conflict of 
-   law provisions.
+### 3. RESTRICTIONS
 
-7. NO WARRANTY
-   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
-   IMPLIED. THE OWNER SHALL NOT BE LIABLE FOR ANY DAMAGES ARISING FROM THE USE 
-   OF THIS SOFTWARE.
+You may **NOT**, without express written permission from the Owner:
 
-UNAUTHORIZED COPYING, DISTRIBUTION, OR USE IS STRICTLY PROHIBITED AND 
-CONSTITUTES COPYRIGHT INFRINGEMENT SUBJECT TO CIVIL AND CRIMINAL PENALTIES.
+* Copy, reproduce, or duplicate the Software
+* Modify, adapt, or create derivative works
+* Distribute, sell, lease, or transfer the Software
+* Reverse engineer, decompile, or disassemble the Software
+* Remove or alter any copyright notices
+
+### 4. PERSONAL REFERENCE USE ONLY
+
+This Software is made publicly available solely for the Owner's personal
+reference and portfolio demonstration purposes.
+
+### 5. ENFORCEMENT
+
+Any unauthorized use, copying, or distribution of this Software constitutes
+copyright infringement and will result in:
+
+* Immediate legal action under applicable copyright laws
+* Claims for monetary damages and injunctive relief
+* Recovery of attorney fees and court costs
+* Criminal prosecution where applicable
+
+### 6. LEGAL JURISDICTION
+
+This license shall be governed by and construed in accordance with the laws
+applicable to the Owner's jurisdiction, without regard to its conflict of
+law provisions.
+
+### 7. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED. THE OWNER SHALL NOT BE LIABLE FOR ANY DAMAGES ARISING FROM THE USE
+OF THIS SOFTWARE.
+
+---
+
+## ADDITIONAL BINDING TERMS
+
+By accessing, copying, or using any part of this repository, you agree to the
+following additional binding terms:
+
+1. If you do not agree to these terms, you must not access, copy, or use any
+   content in this repository.
+2. The repository owner is **gnanesh-16** ("Owner").
+3. Contact for approvals: [https://in.linkedin.com/in/gnaneshbalusa](https://in.linkedin.com/in/gnaneshbalusa)
+4. No rights are granted unless explicitly approved in writing by the Owner.
+5. All materials are provided **AS IS** without warranties of any kind.
+
+---
+
+## USE PROHIBITIONS (NON-EXHAUSTIVE)
+
+Without prior **explicit written approval** from the Owner, you may **NOT**:
+
+* Copy, modify, distribute, sublicense, or create derivative works
+* Use content for commercial or non-commercial purposes
+* Embed content in products, services, or platforms
+* Use content in AI/ML models, training datasets, or automated systems
+* Mirror, archive, scrape, or publish screenshots or excerpts
+* Redistribute binaries, source code, or build artifacts
+* Perform public displays, performances, rentals, leases, or sales
+* Remove or alter attribution, copyright, license, trademark, or patent notices
+* Imply association, sponsorship, endorsement, or certification by the Owner
+* Compete with the Owner or provide competing services
+* Use content for consulting, support, advertising, or endorsements
+* Bypass access controls or circumvent technical protections
+* Probe, scan, test vulnerabilities, or disrupt repository operations
+
+---
+
+## LEGAL COMPLIANCE
+
+You must comply with **all applicable laws**, including but not limited to:
+
+* Intellectual property laws
+* Data protection and privacy laws
+* Export control and sanctions laws
+* Consumer protection and competition laws
+* Anti-circumvention and anti-corruption laws
+
+---
+
+## APPROVALS
+
+* All approvals must be **explicit and in writing** from the Owner
+* Approvals may be withheld, conditioned, or revoked at any time
+* Upon revocation, all use must cease immediately and all copies must be destroyed
+* Proof of approval must be retained and provided upon request
+* Any use beyond the scope of approval is unauthorized
+
+---
+
+## SCOPE OF NOTICE
+
+This notice applies to **all contents** of this repository, including but not
+limited to:
+
+* Source code, binaries, scripts, configuration files
+* Documentation, media, data, models, weights, prompts
+* APIs, SDKs, CLIs, GUIs, plugins, extensions
+* Web, mobile, desktop, cloud, embedded, IoT, and firmware assets
+* Build outputs, containers, packages, and deployments
+* Templates, tests, fixtures, migrations, localization files
+* Fonts, icons, styles, themes, layouts, and components
+
+This notice applies to **all versions**, **branches**, **forks**, **derivatives**,
+and **artifacts** unless explicitly re-licensed in writing by the Owner.
+
+---
+
+## RESERVATION OF RIGHTS
+
+* All rights not expressly granted are reserved by the Owner
+* No implied licenses are granted
+* No waiver of rights is implied by delay or omission
+* Invalidity of any provision does not affect remaining provisions
+
+---
+
+## ACCEPTANCE
+
+Continued access or use of this repository constitutes acceptance of this
+license and any future updates.
+
+---
+
+**UNAUTHORIZED COPYING, DISTRIBUTION, OR USE IS STRICTLY PROHIBITED AND
+CONSTITUTES COPYRIGHT INFRINGEMENT SUBJECT TO CIVIL AND CRIMINAL PENALTIES.**
